@@ -289,6 +289,7 @@
 
 ## 7. 이력 (최신이 위)
 
+- **12-07** 신모델 자동 추가 ②(클라우드) — 오늘 ① 런(12-07 02:46 UTC) 성공·추가 0종(보고서 이슈 #144 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: IFM/K2-Horizon-*-Uno-Plus 5종(375B-A23B·MoVA-36B-A4B·7B·3.7B·0.9B) skip(추측 디코딩용 드래프트, HF 태그 draft-model). 기준 미달 4종(flung-8b·flint-v1.1·KLM-1.6-Chat·EKA-1)은 적지 않음.
 - **12-06** 신모델 자동 추가 ②(클라우드) — 오늘 ① 런(12-06 02:32 UTC) 성공·추가 0종(보고서 이슈 #143 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: Amazon-FMR/Ergo wait(보류 구조 model_type=ergo — 선례 없음·HF 접근 막혀 카드 미확인). 기준 미달 5종(Amazon-FMR/Ergo-bf16·black-forest-labs/flung-8b·RecursiveSI/flint-v1.1·MinimaLabs/KLM-1.6-Chat·XingChen-AGI/Xing4.1-Preview)은 적지 않음
 - **12-05** 신모델 자동 추가 ②(클라우드) — 오늘 ① 런(12-05 02:59 UTC) 성공·추가 0종(보고서 이슈 #143), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: Qwen/Qwen4-35B-A3B wait(보류 구조 — 디스크 n-gram 임베딩 표, Qwen3.8-Flash-Next 와 같은 사유·HF 접근 막혀 카드 미확인). 기준 미달 6종(Amazon-FMR/Ergo·Ergo-bf16·black-forest-labs/flung-8b·RecursiveSI/flint-v1.1·MinimaLabs/KLM-1.6-Chat·XingChen-AGI/Xing4.1-Preview)은 적지 않음
 - **12-04** 신모델 자동 추가 ②(클라우드) — 오늘 ① 런(12-03 21:05 UTC) 성공·추가 0종(보고서 이슈 #141), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: Aleph-Alpha/Bienenelfe-1.1 wait(보류 구조 kolibri1_1), google/medgemma-2-26B-A4B-it wait(게이트 — HF 접근 막혀 config 미확인), openbmb/MiniCPM5-15B-A2.5B-LiteRT skip(LiteRT 변환판). 기준 미달 6종(Amazon-FMR/Ergo·Ergo-bf16·RecursiveSI/flint-v1.1·MinimaLabs/KLM-1.6-Chat·KRAFTON/Raon-1-mini·XingChen-AGI/Xing4.1-Preview)은 적지 않음
