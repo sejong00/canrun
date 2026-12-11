@@ -85,5 +85,6 @@
   { "hfId": "IFM/K2-Horizon-MoVA-36B-A4B-Uno-Plus", "decision": "skip", "reason": "추측 디코딩용 드래프트 모델(HF 태그 draft-model·speculative-decoding — 12-07 ① 런 '확인 필요', 출시 12-05, 30일 다운로드 0회) — 계산기 대상이 아님. 클라우드에서 HF 접근이 막혀 카드는 직접 못 읽음", "decidedAt": "2026-12-07" },
   { "hfId": "IFM/K2-Horizon-7B-Uno-Plus", "decision": "skip", "reason": "추측 디코딩용 드래프트 모델(HF 태그 draft-model·speculative-decoding — 12-07 ① 런 '확인 필요', 출시 12-05, 30일 다운로드 0회) — 계산기 대상이 아님. 클라우드에서 HF 접근이 막혀 카드는 직접 못 읽음", "decidedAt": "2026-12-07" },
   { "hfId": "IFM/K2-Horizon-3.7B-Uno-Plus", "decision": "skip", "reason": "추측 디코딩용 드래프트 모델(HF 태그 draft-model·speculative-decoding — 12-07 ① 런 '확인 필요', 출시 12-05, 30일 다운로드 0회) — 계산기 대상이 아님. 클라우드에서 HF 접근이 막혀 카드는 직접 못 읽음", "decidedAt": "2026-12-07" },
-  { "hfId": "IFM/K2-Horizon-0.9B-Uno-Plus", "decision": "skip", "reason": "추측 디코딩용 드래프트 모델(HF 태그 draft-model·speculative-decoding — 12-07 ① 런 '확인 필요', 출시 12-05, 30일 다운로드 0회) — 계산기 대상이 아님. 클라우드에서 HF 접근이 막혀 카드는 직접 못 읽음", "decidedAt": "2026-12-07" }
+  { "hfId": "IFM/K2-Horizon-0.9B-Uno-Plus", "decision": "skip", "reason": "추측 디코딩용 드래프트 모델(HF 태그 draft-model·speculative-decoding — 12-07 ① 런 '확인 필요', 출시 12-05, 30일 다운로드 0회) — 계산기 대상이 아님. 클라우드에서 HF 접근이 막혀 카드는 직접 못 읽음", "decidedAt": "2026-12-07" },
+  { "hfId": "Aleph-Alpha/Bienenelfe-Mini-Base", "decision": "skip", "reason": "Base 모델(12-10 ① 런 '확인 필요', 출시 11-27, 30일 다운로드 45회) — 대화용(Instruct) 모델이 아님. 대화용 짝이 나오면 그쪽을 넣음. 클라우드에서 HF 접근이 막혀 카드는 직접 못 읽음", "decidedAt": "2026-12-11" }
 ]
