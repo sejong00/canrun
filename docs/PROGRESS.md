@@ -289,6 +289,7 @@
 
 ## 7. 이력 (최신이 위)
 
+- **12-13** 신모델 자동 추가 ②(클라우드) — 12-12 ① 런(11:19 UTC) 성공·추가 0종(보고서 이슈 #148 코멘트), 12-11 ① 런도 추가 0종(#147), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: Zyphra/ZAYA1.5-8B-Diffusion skip(추측 디코딩용 드래프트), thinkingmachines/Inkling-2-Mini-Base skip(Base). 기준 미달 3종(flung-8b·flint-v1.1·EKA-1)은 적지 않음. 오늘(12-13) ① 런은 12:00 KST 기준 시작 전
 - **12-11** 신모델 자동 추가 ②(클라우드) — 신모델 자동 추가 PR #146(12-10 ① 런) — 추가: Nanbeige/Nanbeige4.3-3B(Nanbeige4.2 3B 와 같은 반복 층 구조, 생각 모드 default-on). 바로잡은 값: 용도 chat → chat·reasoning(생각 모드 관례, Nanbeige4.3 33B 와 같게), addedAt·dataUpdated 를 머지한 날(12-11)로, note 에 판정 근거(최대 컨텍스트는 config 값 — HF 접근 막혀 카드 미대조, 모델 소개도 건너뜀). 스킵 목록: Aleph-Alpha/Bienenelfe-Mini-Base skip(Base). 기준 미달 4종(flung-8b·flint-v1.1·EKA-1·KLM-1.6-Chat)은 적지 않음. 오늘(12-11) ① 런은 12:00 KST 기준 시작 전
 - **12-07** 신모델 자동 추가 ②(클라우드) — 오늘 ① 런(12-07 02:46 UTC) 성공·추가 0종(보고서 이슈 #144 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: IFM/K2-Horizon-*-Uno-Plus 5종(375B-A23B·MoVA-36B-A4B·7B·3.7B·0.9B) skip(추측 디코딩용 드래프트, HF 태그 draft-model). 기준 미달 4종(flung-8b·flint-v1.1·KLM-1.6-Chat·EKA-1)은 적지 않음.
 - **12-06** 신모델 자동 추가 ②(클라우드) — 오늘 ① 런(12-06 02:32 UTC) 성공·추가 0종(보고서 이슈 #143 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: Amazon-FMR/Ergo wait(보류 구조 model_type=ergo — 선례 없음·HF 접근 막혀 카드 미확인). 기준 미달 5종(Amazon-FMR/Ergo-bf16·black-forest-labs/flung-8b·RecursiveSI/flint-v1.1·MinimaLabs/KLM-1.6-Chat·XingChen-AGI/Xing4.1-Preview)은 적지 않음
