@@ -88,5 +88,6 @@
   { "hfId": "IFM/K2-Horizon-0.9B-Uno-Plus", "decision": "skip", "reason": "추측 디코딩용 드래프트 모델(HF 태그 draft-model·speculative-decoding — 12-07 ① 런 '확인 필요', 출시 12-05, 30일 다운로드 0회) — 계산기 대상이 아님. 클라우드에서 HF 접근이 막혀 카드는 직접 못 읽음", "decidedAt": "2026-12-07" },
   { "hfId": "Aleph-Alpha/Bienenelfe-Mini-Base", "decision": "skip", "reason": "Base 모델(12-10 ① 런 '확인 필요', 출시 11-27, 30일 다운로드 45회) — 대화용(Instruct) 모델이 아님. 대화용 짝이 나오면 그쪽을 넣음. 클라우드에서 HF 접근이 막혀 카드는 직접 못 읽음", "decidedAt": "2026-12-11" },
   { "hfId": "Zyphra/ZAYA1.5-8B-Diffusion", "decision": "skip", "reason": "추측 디코딩용 드래프트 모델(12-12 ① 런 '확인 필요', 출시 12-09, 30일 다운로드 246회) — 계산기 대상이 아님. 클라우드에서 HF 접근이 막혀 카드는 직접 못 읽음", "decidedAt": "2026-12-13" },
-  { "hfId": "thinkingmachines/Inkling-2-Mini-Base", "decision": "skip", "reason": "Base 모델(12-12 ① 런 '확인 필요', 출시 12-09, 30일 다운로드 24회) — 대화용(Instruct) 모델이 아님. 대화용 짝 thinkingmachines/Inkling-2-Mini 는 보류 구조로 wait. 클라우드에서 HF 접근이 막혀 카드는 직접 못 읽음", "decidedAt": "2026-12-13" }
+  { "hfId": "thinkingmachines/Inkling-2-Mini-Base", "decision": "skip", "reason": "Base 모델(12-12 ① 런 '확인 필요', 출시 12-09, 30일 다운로드 24회) — 대화용(Instruct) 모델이 아님. 대화용 짝 thinkingmachines/Inkling-2-Mini 는 보류 구조로 wait. 클라우드에서 HF 접근이 막혀 카드는 직접 못 읽음", "decidedAt": "2026-12-13" },
+  { "hfId": "nokeepai/Qwen4-35B-A3B-Unbound-Basalt", "decision": "skip", "reason": "제3자 무검열(Unbound) 파인튜닝 파생판(12-13 ① 런 '확인 필요' — 게이트라 config 를 받지 못해 계획 실패, 출시 12-05, 30일 다운로드 375,117회) — 허용 목록 밖 제작사이고 원본 Qwen/Qwen4-35B-A3B 가 보류 구조(디스크 n-gram 임베딩 표)로 wait. 카탈로그는 원본 제작사 모델을 넣음. 클라우드에서 HF 접근이 막혀 카드는 직접 못 읽음", "decidedAt": "2026-12-14" }
 ]
