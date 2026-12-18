@@ -289,6 +289,7 @@
 
 ## 7. 이력 (최신이 위)
 
+- **12-18** 신모델 자동 추가 ②(클라우드) — 12-18 ① 런(00:54 UTC) 성공·추가 0종(보고서 이슈 #152 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: ibm-granite/granite-switch-4.2-preview wait(보류 구조 granite_switch — 4.1 판과 같이 llama.cpp 본선 지원·GGUF 대기). 기준 미달 3종(Maincode/Matilda-Quokka-1-40B·black-forest-labs/flung-8b·Cloudflare/clef-2)은 적지 않음
 - **12-16** 신모델 자동 추가 ②(클라우드) — 12-15 ① 런(15:34 UTC) 성공·추가 0종(보고서 이슈 #150 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: deepseek-ai/DeepSeek-V4.1-Flash-1214 wait(보류 구조 deepseek_v41_text — 1017 판과 같이 llama.cpp 본선 지원 대기), ukisai/Swift-Qwen4-35B-A3B-Basalt skip(제3자 파인튜닝 파생판, 원본 Qwen4-35B-A3B 는 보류 구조로 wait). 기준 미달 2종(black-forest-labs/flung-8b·Cloudflare/clef-2)은 적지 않음
 - **12-14** 신모델 자동 추가 ②(클라우드) — 12-13 ① 런(09:14 UTC) 성공·추가 0종(보고서 이슈 #149 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: nokeepai/Qwen4-35B-A3B-Unbound-Basalt skip(제3자 무검열 파인튜닝, 원본 Qwen4-35B-A3B 는 보류 구조로 wait). 기준 미달 2종(black-forest-labs/flung-8b·Cloudflare/clef-2)은 적지 않음
 - **12-13** 신모델 자동 추가 ②(클라우드) — 12-12 ① 런(11:19 UTC) 성공·추가 0종(보고서 이슈 #148 코멘트), 12-11 ① 런도 추가 0종(#147), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: Zyphra/ZAYA1.5-8B-Diffusion skip(추측 디코딩용 드래프트), thinkingmachines/Inkling-2-Mini-Base skip(Base). 기준 미달 3종(flung-8b·flint-v1.1·EKA-1)은 적지 않음. 오늘(12-13) ① 런은 12:00 KST 기준 시작 전
