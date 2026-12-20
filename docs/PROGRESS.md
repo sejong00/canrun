@@ -289,6 +289,7 @@
 
 ## 7. 이력 (최신이 위)
 
+- **12-20** 신모델 자동 추가 ②(클라우드) — 12-19 23:57 UTC ① 런 성공·추가 0종(보고서 이슈 #154 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: allenai/Olmo-Research-Preview-72B-A4B-Base skip(Base). 기준 미달 3종(GeneralReasoning/Relic-Y2K-20B-Chat·Maincode/Matilda-Quokka-1-40B·Cloudflare/clef-2)은 적지 않음
 - **12-19** 신모델 자동 추가 ②(클라우드) — 12-19 ① 런(00:48 UTC) 성공·추가 0종(보고서 이슈 #153 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: tencent/Qwen4-35B-A3B-DSpine2-b8 skip(추측 디코딩 드래프트), meta-models/Muse-Glimmer-1.5-30B-ExecuTorch skip(ExecuTorch 내보내기 사본), mistralai/NemoChonk-Nano-95B-A7B-Preview·NemoChonk-Flash-422B-A24B-Preview wait(config 를 받지 못함·Preview 판), meta-models/Muse-Glimmer-1.5-30B wait(Q4_K 파일이 실제 Q4_K_S), nvidia/Nemotron-Labs-Cascade-3-30B-A3B wait(Q4_K_M GGUF 없음). 기준 미달 3종(GeneralReasoning/Relic-Y2K-20B-Chat·Maincode/Matilda-Quokka-1-40B·Cloudflare/clef-2)은 적지 않음
 - **12-18** 신모델 자동 추가 ②(클라우드) — 12-18 ① 런(00:54 UTC) 성공·추가 0종(보고서 이슈 #152 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: ibm-granite/granite-switch-4.2-preview wait(보류 구조 granite_switch — 4.1 판과 같이 llama.cpp 본선 지원·GGUF 대기). 기준 미달 3종(Maincode/Matilda-Quokka-1-40B·black-forest-labs/flung-8b·Cloudflare/clef-2)은 적지 않음
 - **12-16** 신모델 자동 추가 ②(클라우드) — 12-15 ① 런(15:34 UTC) 성공·추가 0종(보고서 이슈 #150 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: deepseek-ai/DeepSeek-V4.1-Flash-1214 wait(보류 구조 deepseek_v41_text — 1017 판과 같이 llama.cpp 본선 지원 대기), ukisai/Swift-Qwen4-35B-A3B-Basalt skip(제3자 파인튜닝 파생판, 원본 Qwen4-35B-A3B 는 보류 구조로 wait). 기준 미달 2종(black-forest-labs/flung-8b·Cloudflare/clef-2)은 적지 않음
