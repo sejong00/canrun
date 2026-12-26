@@ -289,6 +289,7 @@
 
 ## 7. 이력 (최신이 위)
 
+- **12-26** 신모델 자동 추가 ②(클라우드) — 12-26 ① 런(01:28 UTC) 성공·추가 0종(보고서 이슈 #159 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8 skip(추측 디코딩 드래프트), inclusionAI/Ling-3.3-flash wait(보류 구조 bailing_hybrid 변형). 기준 미달 4종(GeneralReasoning/Relic-Y2K-20B-Chat·Sauers/daughter-eim1·third-intelligence/edama-petit-0.1-31b-a3b·Maincode/Matilda-Quokka-1-40B)은 적지 않음
 - **12-25** 신모델 자동 추가 ②(클라우드) — 12-25 ① 런(01:32 UTC) 성공·추가 0종(보고서 이슈 #158 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: tencent/Hy4.1-flash wait(보류 구조 hy_v4_flash — Hy4-flash 와 같은 구조). 기준 미달 4종(GeneralReasoning/Relic-Y2K-20B-Chat·Sauers/daughter-eim1·third-intelligence/edama-petit-0.1-31b-a3b·Maincode/Matilda-Quokka-1-40B)은 적지 않음
 - **12-23** 신모델 자동 추가 ②(클라우드) — 12-23 ① 런(01:33 UTC) 성공·추가 0종(보고서 이슈 #156 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: inclusionAI/finerich_27B wait(처음 보는 라이선스 unknown), inclusionAI/finerich_8B·finerich_4B wait(보류 구조 qwen3_vl_text), nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 wait(보류 구조 dory2). 기준 미달 3종(GeneralReasoning/Relic-Y2K-20B-Chat·third-intelligence/edama-petit-0.1-31b-a3b·Maincode/Matilda-Quokka-1-40B)은 적지 않음
 - **12-20** 신모델 자동 추가 ②(클라우드) — 12-19 23:57 UTC ① 런 성공·추가 0종(보고서 이슈 #154 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: allenai/Olmo-Research-Preview-72B-A4B-Base skip(Base). 기준 미달 3종(GeneralReasoning/Relic-Y2K-20B-Chat·Maincode/Matilda-Quokka-1-40B·Cloudflare/clef-2)은 적지 않음
