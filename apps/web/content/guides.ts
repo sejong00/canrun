@@ -86,7 +86,7 @@ export type GuideSlug = (typeof GUIDE_SLUGS)[number];
 
 /** 배치 1 모델(docs/04 §3) — vram·mac 그리드가 공유 */
 const BATCH1_MODELS = ['llama-3.1-8b', 'gemma-3-12b', 'qwen3-14b', 'gpt-oss-20b', 'qwen3-30b-a3b-2507', 'gpt-oss-120b'] as const;
-/** 배치 2 모델(data/publish.json, 10-29 D129 개방) — 배치 2 콤보의 가이드 인바운드(D44) */
+/** 배치 2 모델(data/publish.json) — 12-31 D131 로 배치 2 를 닫아 셀에 링크는 없고 판정만 보인다 */
 const BATCH2_MODELS = [
   'gemma-4-26b-a4b', 'gemma-4-31b', 'gemma-4-12b', 'qwen3.8-27b', 'qwen3.6-35b-a3b', 'qwen3.5-35b-a3b',
   'qwen3.5-9b', 'qwen3.5-27b', 'qwen3.5-122b-a10b', 'qwen3-8b', 'qwen3-32b', 'llama-3.3-70b',

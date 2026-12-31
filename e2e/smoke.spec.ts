@@ -5,7 +5,7 @@
  * 여기는 브라우저에서만 드러나는 것: 콘솔 에러·깨진 요청 0, 렌더된 h1·배지, 스위처·허브·인접 링크 이동,
  * 그리고 **뒤로가기(history) 후 실패 요청 0** — postbuild 가 RSC `.txt` 를 프루닝(D18)해도 클라이언트가
  * 페이로드를 요청하지 않음을 확인하는 유일한 브라우저 경로.
- * 점 포함 슬러그(qwen3.5-9b)를 일부러 대표로 둔다 — 확장자로 오인되는 경로 매핑 회귀 방지. 콤보는 점 슬러그가
+ * 점 포함 슬러그(qwen3.5-9b·llama-3.1-8b)를 일부러 대표로 둔다 — 확장자로 오인되는 경로 매핑 회귀 방지. 콤보는 점 슬러그가
  * 중간 세그먼트에 오는 중첩 경로 + cpu-moe(MoE) 페이지 하나씩.
  *
  * 셀렉터 계약(apps/web 이 지킨다):
@@ -43,9 +43,9 @@ type PageSpec = {
   combo: boolean;
   /**
    * 콤보 분해 바 각주(10-03 D62): 'mtp' = 그래픽카드에 다 올렸고 파일 일부(입력 임베딩·MTP 블록)가 GPU 밖 — MTP 안내 포함,
-   * 'none' = 각주 없음(cpu-moe 인데 MTP 블록이 없는 파일)
+   * 'embedding' = 입력 임베딩만 GPU 밖(MTP 블록 없는 파일), 'none' = 각주 없음(cpu-moe 인데 MTP 블록이 없는 파일)
    */
-  vramNote?: 'mtp' | 'none';
+  vramNote?: 'mtp' | 'embedding' | 'none';
 };
 
 const PAGES: readonly PageSpec[] = [
@@ -55,7 +55,11 @@ const PAGES: readonly PageSpec[] = [
   { name: 'model hub', path: '/model/qwen3.5-9b', structured: true, combo: false },
   // 10-03 D63 — 상수 상태 층 하이브리드(KDA + MLA) 신모델 허브
   { name: 'model hub hybrid', path: '/model/ling-3.0-tiny', structured: true, combo: false },
-  { name: 'combo', path: '/can-i-run/qwen3.5-9b/on/rtx-4060', structured: true, combo: true, vramNote: 'mtp' },
+  { name: 'combo', path: '/can-i-run/llama-3.1-8b/on/rtx-4060', structured: true, combo: true, vramNote: 'embedding' },
+  // MTP 안내가 붙는 조합은 배치 2 에만 있다 — 배치 2 가 열려 페이지가 생길 때만 검사한다 (12-31 D131)
+  ...(isComboIndexable('qwen3.5-9b', 'rtx-4060')
+    ? [{ name: 'combo mtp', path: '/can-i-run/qwen3.5-9b/on/rtx-4060', structured: true, combo: true, vramNote: 'mtp' } as const]
+    : []),
   {
     name: 'combo moe',
     path: '/can-i-run/qwen3-30b-a3b-2507/on/rtx-3060-12gb',
@@ -218,6 +222,11 @@ for (const locale of LOCALES) {
             await expect(notes).toContainText('llama.cpp');
             await expect(notes).toContainText('MTP');
             await expect(notes).toContainText('--spec-type draft-mtp');
+          } else if (spec.vramNote === 'embedding') {
+            await expect(notes).toHaveCount(1);
+            await expect(notes).toBeVisible();
+            await expect(notes).toContainText('llama.cpp');
+            await expect(notes).not.toContainText('MTP');
           } else {
             await expect(notes).toHaveCount(0);
           }

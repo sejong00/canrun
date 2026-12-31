@@ -4,7 +4,7 @@
  * 실행 명령 교체, 그리고 지연 청크 없음(초기 스크립트만) + 뒤로가기 실패 요청 0(D18).
  */
 import { expect, test } from '@playwright/test';
-import { clickThrough, collectProblems, LOCALES, localePath, open, RANGE_RE, trackChunkRequests } from './helpers';
+import { clickThrough, collectProblems, isComboIndexable, LOCALES, localePath, open, RANGE_RE, trackChunkRequests } from './helpers';
 
 const COMBOS = ['/can-i-run/qwen3-14b/on/rtx-4060', '/can-i-run/qwen3-30b-a3b-2507/on/rtx-3060-12gb'];
 
@@ -135,7 +135,7 @@ for (const locale of LOCALES) {
 
   test.describe(`${locale} combo island summaries stay truthful (re-verification)`, () => {
     test('a page without a run command never talks about "the commands below"', async ({ page }) => {
-      await open(page, localePath(locale, '/can-i-run/llama-3.3-70b/on/rtx-4060'));
+      await open(page, localePath(locale, '/can-i-run/gpt-oss-120b/on/apple-m4'));
       await expect(page.locator('[data-no-run]')).toBeVisible();
       await page.locator('button[data-ctx-tick="4096"]').click();
       const summary = page.locator('[data-live-summary]');
@@ -145,12 +145,11 @@ for (const locale of LOCALES) {
     });
 
     test('a dGPU no-fit cell names VRAM plus RAM as the limit, not VRAM alone', async ({ page }) => {
-      await open(page, localePath(locale, '/can-i-run/llama-3.3-70b/on/rtx-5090'));
-      await page.locator('button[data-ctx-tick="65536"]').click();
+      await open(page, localePath(locale, '/can-i-run/qwen3-30b-a3b-2507/on/rtx-4060'));
+      await page.locator('button[data-ctx-tick="262144"]').click();
       const summary = page.locator('[data-live-summary]');
-      await expect(summary).toHaveAttribute('data-ctx', '65536');
-      await expect(summary).toContainText('VRAM');
-      await expect(summary).toContainText('RAM');
+      await expect(summary).toHaveAttribute('data-ctx', '262144');
+      await expect(summary).toContainText(/VRAM.*RAM/);
     });
   });
 
@@ -264,6 +263,8 @@ for (const locale of LOCALES) {
     });
 
     test('a page without a static run command shows the command a bigger RAM allows, never "the commands below"', async ({ page }) => {
+      // 정적 명령이 없는 그래픽카드 조합은 배치 2 에만 있다 — 배치 2 가 열려 페이지가 생길 때만 검사한다 (12-31 D131)
+      test.skip(!isComboIndexable('llama-3.3-70b', 'rtx-4060'), 'no published dGPU combo without a static command');
       await open(page, localePath(locale, '/can-i-run/llama-3.3-70b/on/rtx-4060'));
       await expect(page.locator('[data-no-run]')).toBeVisible();
       // 명령이 없는 자리에서도 다른 RAM 의 명령이 있는 곳을 가리킨다
