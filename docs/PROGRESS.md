@@ -290,6 +290,7 @@
 
 ## 7. 이력 (최신이 위)
 
+- **01-01** 신모델 자동 추가 ②(클라우드) — 01-01 ① 런(01:59 UTC) 성공·추가 0종(보고서 이슈 #162 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: riverai-org/River-1-Base skip(Base 모델 — 대화용이 아님). 기준 미달 3종(Sauers/daughter-eim1·Agnes-AI/Agnes-3.1-Flash·Agnes-AI/Agnes-3.1-Pro)은 적지 않음
 - **12-31** D131 — 색인 배치 2 를 닫아 조합 페이지 360 → 120쪽(사용자 요청, 10-28 구글 노출 급락 대응). 사이트맵 조합 en·ko 각 60. 게이트: validate-data · typecheck · lint · 유닛 1,779 · verify-engine · build · export · 로컬 E2E(Edge) 248 통과·2 건너뜀(배치 2 에만 있던 상황 — 정적 명령 없는 dGPU 조합; MTP 조합 묶음도 배치 2 가 열릴 때만 돈다)
 - **12-31** 신모델 자동 추가 ②(클라우드) — 12-31 ① 런(01:49 UTC) 성공·추가 0종(보고서 이슈 #161 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: inclusionAI/LLaDA3.0-Air-Preview wait(처음 보는 구조 llada3_moe — 확산 언어 모델). 기준 미달 2종(Sauers/daughter-eim1·GeneralReasoning/Relic-Y2K-20B-Chat)은 적지 않음
 - **12-30** 신모델 자동 추가 ②(클라우드) — 12-30 ① 런(02:04 UTC) 성공·추가 0종(보고서 이슈 #161 코멘트), 열린 신모델 PR 없음. 확인 필요 후보를 스킵 목록에: nokeepai/Muse-Glimmer-1.5-30B-Unbound-Basalt skip(제3자 무검열 파생판 — 원본 meta-models/Muse-Glimmer-1.5-30B 는 wait). 기준 미달 2종(Sauers/daughter-eim1·GeneralReasoning/Relic-Y2K-20B-Chat)은 적지 않음
